@@ -18,13 +18,13 @@
 
 # <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="30px" alt="wave"> Hi there
 
-My name is **Arseny** — a developer and Linux enthusiast building AI tools, local-first remote bridges, and security-hardened web apps.
+My name is **Arseny**. I am a developer and a Linux enthusiast; I create tools based on artificial intelligence and software for hardware.
 
-💻 My interests lie within **AI agents**, **cybersecurity**, **Linux (Fedora)**, and **zero-dependency web engineering**
+My interests lie within **AI agents**, **cybersecurity**, **Linux**, and **zero-dependency web engineering**
 
-🛡️ Currently focused on hardened automation & remote access workflows around **Google Antigravity 2**
+In addition to programming, I’m interested in physics and building devices for process automation.
 
-⚡ Outside coding, I enjoy physics experiments, hardware tinkering, and minimalist UI design
+I use the following languages: assembly, C++, Python, JavaScript, Java.
 
 ## <img src="https://media.giphy.com/media/VgCDAzcKvsR6OM0uWg/giphy.gif" width="42" alt="stats"> GitHub Stats
 
@@ -33,7 +33,7 @@ My name is **Arseny** — a developer and Linux enthusiast building AI tools, lo
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=arsennnnny&langs_count=5&layout=compact&theme=react&bg_color=1F222E&title_color=F85D7F&hide_border=true&icon_color=F8D866" alt="Arseny's Top Languages" height="175" />
 </p>
 
-<h2 align="center">👨‍💻 Featured Repositories 👨‍💻</h2>
+<h2 align="center"> Featured Repositories </h2>
 
 <!-- Repo info cards - https://github.com/anuraghazra/github-readme-stats -->
 <p align="center">
