@@ -38,6 +38,9 @@ My name is **Arseny**.
   <a href="https://github.com/arsennnnny/bowditch-pendulum-sim">
     <img width="390" src="https://github-readme-stats.vercel.app/api/pin/?username=arsennnnny&repo=bowditch-pendulum-sim&theme=react&bg_color=1F222E&title_color=F85D7F&hide_border=true&icon_color=F8D866&show_icons=false" alt="Bowditch Pendulum 3D Simulator" />
   </a>
+  <a href="https://github.com/arsennnnny/eschools-grades-parser">
+    <img width="390" src="https://github-readme-stats.vercel.app/api/pin/?username=arsennnnny&repo=eschools-grades-parser&theme=react&bg_color=1F222E&title_color=F85D7F&hide_border=true&icon_color=F8D866&show_icons=false" alt="e-schools Grades Parser" />
+  </a>
 </p>
 
 <p align="center">
